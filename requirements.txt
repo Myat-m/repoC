@@ -1,0 +1,5 @@
+# Runtime: doxygen_log_parser.py uses the Python 3 standard library only,
+# so nothing here is needed just to run the parser in the pipeline.
+#
+# Development / CI (unit tests):
+pytest==8.3.4

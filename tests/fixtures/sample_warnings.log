@@ -1,0 +1,13 @@
+Searching for include files...
+/workspace/repoA/src/core/lib/surface/call.h:42: warning: Member grpc_call_arena_alloc(grpc_call *, size_t) (function) has @param documentation sections but no @brief
+/workspace/repoA/src/core/lib/channel/channel_stack.cc:118: warning: argument 'elem' of command @param is not found in the argument list of grpc_channel_next_op(grpc_channel_element *elem)
+/workspace/repoA/src/cpp/client/channel_cc.cc:77: warning: The following parameters of grpc::Channel::CreateCall are not documented:
+  parameter 'method'
+  parameter 'context'
+/workspace/repoA/src/core/ext/filters/http/client/http_client_filter.cc:9: error: unable to resolve reference to 'grpc_http_client_filter' for \ref command
+C:\workspace\repoA\src\core\lib\iomgr\tcp_windows.cc:203: warning: Found unknown command '\retval'
+warning: Tag file '/workspace/tags/extra.tag' does not exist or is not a tag file
+Generating docs for compound grpc::Channel...
+
+/workspace/repoA/src/core/lib/gprpp/ref_counted.h:355: warning: Detected potential recursive class relation between class grpc_core::RefCounted and base class grpc_core::RefCounted<Child>
+Notice: Consider running doxygen with -d Preprocessor for more info.
